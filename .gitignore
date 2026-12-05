@@ -1,0 +1,31 @@
+# Secrets & Environment Variables
+.env
+.env.*
+!.env.example
+
+# Python Virtual Environments & Cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local SQLite State
+data/*.db
+data/*.db-*
+data/*.sqlite3
+
+# Frontend Node Dependencies
+frontend/node_modules/
+
+# Demo Video Output (large binary; regenerate via record_demo.py)
+demo-recordings/*.mp4
+demo-recordings/*.webm
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
